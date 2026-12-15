@@ -1,0 +1,14 @@
+# xAI (Grok)
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai
+
+# Cursor（原 0.Common.AI 的 4 条，2026-12-15 决定并入 SpaceXAI）
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+
+# Cursor / SpaceXAI 新增（原不在 0.Common.AI 中）
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,spacexsi.com

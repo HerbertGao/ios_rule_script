@@ -1,0 +1,58 @@
+# Apple Intelligent Services
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+
+# Microsoft Copilot
+DOMAIN,gateway.bingviz.microsoft.net
+DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN,services.bingapis.com
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,m365copilot.com
+
+# GitHub Copilot
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,origin-tracker.githubusercontent.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# Groq
+DOMAIN,api.groq.com
+
+# JetBrains AI
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
+DOMAIN-SUFFIX,jetbrains.ai
+
+# Command Code
+DOMAIN,api.commandcode.ai
+DOMAIN-SUFFIX,commandcode.ai
+
+# OpenCode
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,opncd.ai
+
+# OpenRouter
+DOMAIN-SUFFIX,openrouter.ai
+
+# Perplexity
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+
+# Qwen (Qwen Studio / International)
+DOMAIN-SUFFIX,qwen.ai
+
+# Tencent Hunyuan (TokenHub International)
+DOMAIN,tokenhub-intl.tencentmaas.cn
+DOMAIN,tokenhub-intl.tencentmaas.com
+
+# Together AI
+DOMAIN,api.together.xyz
+
+# Zhipu (Z.ai International)
+DOMAIN-SUFFIX,z.ai
